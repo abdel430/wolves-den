@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- html settings to make page work on phones and tablets, still more in css -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Welcome to the Wolves Den</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- title -->
+    <header>
+        <h1 class="page-title">It's Hunting Season</h1>
+        <p class="page-subtitle">A beginner's guide to the 2026-2027 Minnesota Timberwolves</p>
+    </header>
+
+    <!-- banner image -->
+    <img src="banner.jpg" alt="Timberwolves players on the court" class="banner-photo">
+
+    <main class="container">
+
+<!-- facts section -->
+        <section>
+            <h2 class="section-name">Quick Hitters</h2>
+
+            <div class="card-row">
+                <div class="info-card">
+                    <p class="stat-label">Projected Record</p>
+                    <p class="stat-value">58-24</p>
+                </div>
+                <div class="info-card">
+                    <p class="stat-label">Last Season's Result</p>
+                    <p class="stat-value">2nd round playoff defeat to San Antonio Spurs</p>
+                </div>
+                <div class="info-card">
+                    <p class="stat-label">Playoff Streak</p>
+                    <p class="stat-value">5 Consecutive Seasons</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Lore -->
+        <section>
+            <h2 class="section-name">Storylines to Watch</h2>
+
+            <div class="card-row">
+                <div class="info-card">
+                    <h3 class="card-title">Trading for LaMelo Ball</h3>
+                    <p class="card-text">Considered both one of the biggest and riskiest moves of the 2026 offseason. Often injured, this talented but unorthodox point guard is as polarizing as they come. How good is he really?</p>
+                </div>
+                <div class="info-card">
+                    <h3 class="card-title">Jonathan Kuminga free agent signing</h3>
+                    <p class="card-text">After weeks of persistent recruitment, Kuminga left money on the table to sign with the Wolves- not only to win, but to set himself up for his first major payday. Will his contract year cause any friction with the team?</p>
+                </div>
+                <div class="info-card">
+                    <h3 class="card-title">Anthony Edwards MVP chase</h3>
+                    <p class="card-text">Considered by many to be a top-5 player at the start of his prime. Can he become the 2nd MVP in team history- and the first since Kevin Garnett in 2004?</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- coach bio here -->
+        <section>
+            <h2 class="section-name">Head Coach</h2>
+
+            <div class="info-card coach-card">
+                <img src="coach.jpg" alt="Head coach Chris Finch" class="coach-photo">
+                <div>
+                    <h3 class="card-title">Chris Finch</h3>
+                    <p class="card-text">No-nonsense defensive-minded coach who gives his players plenty of rope on offense. Players trust Finch because his standards for getting on the court are clear, and he will fervently defend them when speaking to the media. </p>
+                    <ul class="watch-list">
+                        <li>In his 7th season, Finch is the 2nd longest tenured coach in Wolves history, guiding the team through it's most successful stretch in that span.</li>
+                        <li>After playing D3 basketball, Finch started both his professional playing and coaching career in England. Fun fact: In England, he coached against current Sixers coach Nick Nurse.</li>
+                        <li>Returning from Europe, Finch became a head coach in the G-League, even winning a championship in 2010. Finch was then promoted to assistant coach and was on multiple coaching staffs before joining the Wolves in 2021.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    
+        <!-- starting 5 section -->
+
+        <section>
+            <h2 class="section-name">Starting Five</h2>
+
+            <div class="card-row">
+                <div class="info-card player-card">
+                    <img src="player-1.jpg" alt="LaMelo Ball" class="player-photo">
+                    <h3 class="player-name">LaMelo Ball</h3>
+                    <p class="player-role">Point Guard</p>
+                    <div class="player-details hidden">
+                        <p class="card-text">Flashy playmaker. Known for his no look passes and long range 3's. His style is contagious and his presence alone gives his team a fast paced style. He is seen as polarizing and his value is constantly in question due to his chronic ankle injuries and eccentric personality. Introduced to most via his family's reality show, LaMelo could be considered as the first NBA child star.</p>
+                        <p class="card-text">Last season averages: 20 points | 5 rebounds | 7 assists</p>
+                    </div>
+                    <button class="show-more-button" onclick="toggleReport(this)">Show more</button>
+                </div>
+
+                <div class="info-card player-card">
+                    <img src="player-2.jpg" alt="Ant" class="player-photo">
+                    <h3 class="player-name">Anthony Edwards</h3>
+                    <p class="player-role">Shooting Guard</p>
+                    <div class="player-details hidden">
+                        <p class="card-text">Dynamic scorer with the rare combination of elite athleticism and 3 point accuracy. Gets compared to Michael Jordan and Kobe Bryant for his playing style and competitive fire.</p>
+                        <p class="card-text">Last season averages: 29 points | 5 rebounds | 4 assists</p>
+                    </div>
+                    <button class="show-more-button" onclick="toggleReport(this)">Show more</button>
+                </div>
+
+                <div class="info-card player-card">
+                    <img src="player-3.jpg" alt="Jaden" class="player-photo">
+                    <h3 class="player-name">Jaden McDaniels</h3>
+                    <p class="player-role">Small Forward</p>
+                    <div class="player-details hidden">
+                        <p class="card-text">Premier perimeter defender with a growing offensive game. Close to the ideal NBA small forward. An essential piece to building an NBA team.</p>
+                        <p class="card-text">Last season averages: 15 points | 4 rebounds | 3 assists</p>
+                    </div>
+                    <button class="show-more-button" onclick="toggleReport(this)">Show more</button>
+                </div>
+
+                <div class="info-card player-card">
+                    <img src="player-4.jpg" alt="Kuminga" class="player-photo">
+                    <h3 class="player-name">Jonathan Kuminga</h3>
+                    <p class="player-role">Power Forward</p>
+                    <div class="player-details hidden">
+                        <p class="card-text">Defensive stopper with elite physical gifts. A versatile offensive player, but there are questions on if he is willing to play within a system. He came to Minnesota to dispel those rumors and earn a bigger contract. </p>
+                        <p class="card-text">Last season averages: 12 points | 6 rebounds | 2 assists</p>
+                    </div>
+                    <button class="show-more-button" onclick="toggleReport(this)">Show more</button>
+                </div>
+
+                <div class="info-card player-card">
+                    <img src="player-5.jpg" alt="Rudy" class="player-photo">
+                    <h3 class="player-name">Rudy Gobert</h3>
+                    <p class="player-role">Center</p>
+                    <div class="player-details hidden">
+                        <p class="card-text">Dominating defensive presence with a penchant for goofy mistakes. Considered a polarizing player due his lack of skill on the offensive end. His defensive ability is undeniable but how much his offensive deficiencies limit him will always be a question.</p>
+                        <p class="card-text">Last season averages: 11 points | 12 rebounds | 2 assists</p>
+                    </div>
+                    <button class="show-more-button" onclick="toggleReport(this)">Show more</button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- team identity section -->
+        <section>
+            <h2 class="section-name">Team Identity</h2>
+
+            <div class="info-card">
+                <h3 class="card-title">Defensive minded team with plenty of swagger</h3>
+                
+                <ul class="watch-list">
+                    <li>Elite defense: Consistently one of the best defensive teams in the NBA. This team's formula has been simple, hound opposing ball handlers with their abundance of defenders while having a 4 time defensive player of the year in Rudy Gobert in the back to clean things up.</li>
+                    <li>Chemistry and connectivity: Since drafting Anthony Edwards in 2020, the Wolves have built a strong locker room culture built on brotherhood and a collective will to win. They also might lead the NBA in original handshakes and celebrations after made 3's. </li>
+                    <li>Dynamic shot-making: With Anthony Edwards, the Wolves have always had a strong isolation scoring presence especially late in games. But with the acquisition of Ball, the offense is going to be free flowing while moving at a faster pace. The strategy is to have Ball distribute and keep the offense moving, then have Edwards close quarters and halfs when the defensive pressure is up. </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- traditions section -->
+        <section>
+            <h2 class="section-name">Traditions</h2>
+
+            <div class="card-row">
+                <div class="info-card">
+                    <img src="tradition-1.jpg" alt="Howl-O-Meter" class="tradition-photo">
+                    <h3 class="card-title">Howling</h3>
+                    <p class="card-text">Yes, you read that correctly. Wolves fans howl during free throws to throw off opponents. The fact this is even a thing highlights the quirkiness of Minnesotans.</p>
+                </div>
+                <div class="info-card">
+                    <img src="tradition-2.jpg" alt="Fans waving Naz Reid towels at a game, and a fan's Naz Reid tattoo" class="tradition-photo">
+                    <h3 class="card-title">Tattoos and Towels</h3>
+                    <p class="card-text">The Naz Reid towel has become the single most iconic promotional item offered by the team. And in honor of the longest tenured wolf and local cult hero, fans have gone as far as tattooing Naz Reid's name.</p>
+                </div>
+                <div class="info-card">
+                    <img src="tradition-3.jpg" alt="DLo addresses the crowd" class="tradition-photo">
+                    <h3 class="card-title">Standing Until The First Basket</h3>
+                    <p class="card-text">A tradition that started at the request of former Wolf D'Angelo Russell in an effort to engage the crowd at tip-off. Fans stay on their feet until the Wolves score their first basket, giving the start of games a tense playoff atmosphere. The team with the lowest winning percentage in all professional sports. This signified a shift in Wolves culture for both players and fans.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- minnesota team wordmark at bottom of page -->
+    <footer>
+        <img src="wordmark.jpg" alt="Minnesota Timberwolves" class="footer-wordmark">
+    </footer>
+
+    <!-- what loads the "show more" script -->
+    <script src="script.js"></script>
+
+</body>
+</html>

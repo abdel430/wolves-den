@@ -1,0 +1,223 @@
+/* official team colors, don't change. note: maybe add silver if needed */
+:root {
+    --blue: #24429C;
+    --green: #1CA64C;
+    --white: #FFFFFF;
+    --black: #000000;
+}
+
+
+/* background and text color */
+body {
+    background-color: var(--black);
+    color: var(--white);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+/* title settings */
+
+header {
+    text-align: center;
+    padding: 25px 15px 15px;
+}
+
+.page-title {
+    margin: 0;
+    font-size: 34px;
+}
+
+.page-subtitle {
+    color: var(--green);
+    margin: 8px 0 0;
+    font-size: 17px;
+}
+
+/* banner settings. sets blue borders too */
+.banner-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-top: 16px solid var(--blue);
+    border-bottom: 16px solid var(--blue);
+}
+
+/* what keeps it centered, makes it easier to read on different screens */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* what determines space between sections */
+section {
+    margin-bottom: 35px;
+}
+
+
+/* settings for the green section headings */
+.section-name {
+    color: var(--green);
+    font-size: 24px;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+/* flexbox settings for row of cards, set to wrap to fit smaller screens */
+.card-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* universal style for the cards. box is blue and green outline */
+.info-card {
+    background-color: var(--blue);
+    border: 2px solid var(--green);
+    padding: 15px;
+    flex: 1 1 250px;
+    box-sizing: border-box;
+}
+
+/* settings for the text inside the boxes */
+.card-title {
+    margin: 0 0 8px;
+    font-size: 18px;
+}
+
+
+.card-text {
+    margin: 0 0 10px;
+    line-height: 1.5;
+}
+
+/* settings for quick hitters labels and numbers */
+.stat-label {
+    margin: 0;
+    font-size: 14px;
+    text-align: center;
+}
+
+.stat-value {
+    margin: 5px 0 0;
+    font-size: 26px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* photo and coach bio will be side by side */
+.coach-card {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+.coach-photo {
+    width: 150px;
+    height: auto;
+}
+
+/* player card settings so they can all fit, don't change */
+.player-card {
+    flex: 1 1 160px;
+    align-self: flex-start;
+}
+
+/* settings so the photo fills enough space without overflowing */
+.player-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.player-name {
+    margin: 0;
+    font-size: 18px;
+}
+
+.player-role {
+    margin: 4px 0 10px;
+    font-size: 14px;
+}
+
+.player-details {
+    margin-bottom: 10px;
+}
+
+/* what javascript will use to hide or reveal the scouting report (don't remove) */
+.hidden {
+    display: none;
+}
+
+/* button settings */
+.show-more-button {
+    background-color: var(--black);
+    color: var(--white);
+    border: 1px solid var(--white);
+    padding: 6px 12px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.show-more-button:hover {
+    background-color: var(--green);
+    color: var(--black);
+}
+
+
+/* settings for bulleted lists in coach and team identity sections */
+.watch-list {
+    margin: 10px 0 0;
+    padding-top: 10px;
+    padding-left: 20px;
+    border-top: 1px solid var(--green);
+    line-height: 1.6;
+}
+
+/* what makes tradition photos fill the card width */
+.tradition-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+/* settings for footer, keeps it centered */
+footer {
+    text-align: center;
+    padding: 20px 15px 40px;
+}
+
+
+/* settings for bottom banner image */
+.footer-wordmark {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+}
+
+
+/* Adjustments to make more accessible for mobile users */
+@media (max-width: 600px) {
+    .page-title {
+        font-size: 26px;
+    }
+
+    /* changes structure of page and puts coach photo above bio */
+    .coach-card {
+        flex-direction: column;
+    }
+
+    .coach-photo {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    /* smaller stripes for smaller screens */
+    .banner-photo {
+        border-top-width: 8px;
+        border-bottom-width: 8px;
+    }
+}
+
